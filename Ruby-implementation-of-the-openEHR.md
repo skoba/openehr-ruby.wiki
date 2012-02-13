@@ -10,3 +10,10 @@ The original class nomenclature uses only capital and underscore, because of Eif
 RM defines data types, data structures, supportive information models.
 RM instance is generated form RM objects. Constructors of RM classes need a number of arguments.
 
+## AM(Archetype model)
+AM defines semantics of the clinical concept. AM can be instantiated from ADL file.
+This is an example.
+
+ adl_parser = OpenEHR::Parser::ADLParser.new(File('sample.adl'))
+ archetype = adl_parser.parse
+

@@ -15,5 +15,6 @@ AM defines semantics of the clinical concept. AM can be instantiated from ADL fi
 This is an example.
 
 ` adl_parser = OpenEHR::Parser::ADLParser.new(File('sample.adl'))
+
  archetype = adl_parser.parse
 `

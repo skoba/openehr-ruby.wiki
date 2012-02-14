@@ -14,7 +14,7 @@ RM instance is generated form RM objects. Constructors of RM classes need a numb
 AM defines semantics of the clinical concept. AM can be instantiated from ADL file.
 This is an example.
 
-` adl_parser = OpenEHR::Parser::ADLParser.new(File('sample.adl'))
-
+`
+ adl_parser = OpenEHR::Parser::ADLParser.new(File('sample.adl'))<Br/>
  archetype = adl_parser.parse
 `

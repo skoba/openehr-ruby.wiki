@@ -58,11 +58,12 @@ archetype = adl_parser.parse
 
 * RM
 
-  You can generate RM instance by their constructor with attributes. Because RM needs many parameter to create, we adopt hash style arguments to constructor. For example,
+  You can generate RM instance by their constructor with attributes. Because RM needs many parameter to create, we adopt hash style arguments to constructor not to refer manuals to confirm the order of arguments. For example,
 
 ````
 require 'openehr'
 
-dv_boolean = OpenEHR::RM::DataValue::Basic::DvBoolean(value: true)
+dv_boolean = OpenEHR::RM::DataValue::Basic::DvBoolean.new(value: true)
+dv_amount = OpenEHR::RM::DataTypes::Quantity::DvQuantity.new(magnitude: 10, units: "JPY")
 ````
 The working examples are available under [spec directory](https://github.com/skoba/ruby-impl-openehr/tree/master/spec).

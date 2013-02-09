@@ -20,17 +20,24 @@ Welcome to our openEHR-ruby implementation project. This project provide core li
 
 ## What you need to implement
 
-  This library contains only the core of openEHR technology. If you want to create Rails apps with this library, you need to implement these components, which we are working on. If you can collaborate with us, please, please contact me or leave comment on this page. I always welcome your pull requests and messages.
+  This library contains only the core of openEHR technology. If you want to create Rails apps or other application frameworks with this library, you need to implement these components, which we are working on. If you can collaborate with us, please, please contact me or leave comment on this page. I always welcome your pull requests and messages.
 
 * Persistent layer for RMs
-* RM Factory
+
+You need to implement mapping module, AM to RM, and RM to ActiveRecord or DataMapper.
+
+* Versioning and audit trails
+
+ Version container and audit trails as openEHR specification were implemented, but for Rails, it must be simplify.
+
 * Security module, authentication and user management
 * Demographic service(Patient/People management)
 * Managed UI
 
 ## How to use library
  
- A 'openehr' gem is available from rubygems.org. To install this 'openehr' gem, only to run gem install command.
+  You have to set up Ruby 1.9.3, because this library supports Ruby 1.9.2 or later and now we are developing on Ruby 1.9.3.
+A 'openehr' gem is available from rubygems.org. To install this 'openehr' gem, only to run gem install command.
 
 ``
 gem install openehr
@@ -42,13 +49,20 @@ After you successfully install, you can generate AM/RM instance with this librar
 
  AM instance can be generated from ADL file, which defines archetype of clinical information model. For example,
 
-``
+````
 require 'openehr'
 
 adl_parser = OpenEHR::Parser::ADLParser.new(File('sample.adl'))
 archetype = adl_parser.parse
-``
+````
 
 * RM
 
-  RM 
+  You can generate RM instance by their constructor with attributes. Because RM needs many parameter to create, we adopt hash style arguments to constructor. For example,
+
+````
+require 'openehr'
+
+dv_boolean = OpenEHR::RM::DataValue::Basic::DvBoolean(value: true)
+````
+The working examples are available under [spec directory](https://github.com/skoba/ruby-impl-openehr/tree/master/spec).

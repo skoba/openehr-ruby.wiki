@@ -43,7 +43,7 @@ A 'openehr' gem is available from rubygems.org. To install this 'openehr' gem, o
 gem install openehr
 ``
 
-After you successfully install, you can generate AM/RM instance with this library.
+After you successfully installed 'openehr', you can generate AM/RM instance with this library.
 
 * AM
 

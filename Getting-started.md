@@ -37,11 +37,13 @@ You need to implement mapping module, AM to RM, and RM to ActiveRecord or DataMa
 ## How to use library
  
   You have to set up Ruby 1.9.3, because this library supports Ruby 1.9.2 or later and now we are developing on Ruby 1.9.3.
-A 'openehr' gem is available from rubygems.org. To install this 'openehr' gem, only to run gem install command.
+
+'openehr' gem is available from rubygems.org. To install this 'openehr' gem, only to run gem install command.
 
 ``
 gem install openehr
 ``
+Or, you may add 'gem openehr' to Gemfile for bundler.
 
 After you successfully installed 'openehr', you can generate AM/RM instance with this library.
 

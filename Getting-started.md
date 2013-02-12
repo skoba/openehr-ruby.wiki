@@ -54,7 +54,7 @@ After you successfully installed 'openehr', you can generate AM/RM instance with
 ````
 require 'openehr'
 
-adl_parser = OpenEHR::Parser::ADLParser.new(File('sample.adl'))
+adl_parser = OpenEHR::Parser::ADLParser.new('sample.adl')
 archetype = adl_parser.parse
 ````
 

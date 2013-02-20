@@ -40,7 +40,7 @@ You need to implement mapping module, AM to RM, and RM to ActiveRecord or DataMa
 
 'openehr' gem is available from rubygems.org. To install this 'openehr' gem, only to run gem install command.
 
-``
+``ruby
 gem install openehr
 ``
 Or, you may add 'gem openehr' to Gemfile for bundler.
@@ -51,7 +51,7 @@ After you successfully installed 'openehr', you can generate AM/RM instance with
 
  AM instance can be generated from ADL file, which defines archetype of clinical information model. For example,
 
-````
+````ruby
 require 'openehr'
 
 adl_parser = OpenEHR::Parser::ADLParser.new('sample.adl')
@@ -62,14 +62,14 @@ archetype = adl_parser.parse
 
   You can generate RM instance by their constructor with attributes. Because RM needs many parameter to create, we adopt hash style arguments to constructor not to refer manuals to confirm the order of arguments. For example,
 
-````
+````ruby
 require 'openehr'
 
 dv_boolean = OpenEHR::RM::DataValue::Basic::DvBoolean.new(value: true)
 dv_amount = OpenEHR::RM::DataTypes::Quantity::DvQuantity.new(magnitude: 10, units: "JPY")
 ````
 Factory class is useful to generate RM instances. e.g.
-````Ruby
+````ruby
 require 'openehr'
 
 dv_boolean = OpenEHR::RM::Factory.create("DV_BOOLEAN", value: true)

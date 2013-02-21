@@ -73,7 +73,7 @@ Factory class is useful to generate RM instances. e.g.
 require 'openehr'
 
 dv_boolean = OpenEHR::RM::Factory.create("DV_BOOLEAN", value: true)
-dv_amount = OpenEHR::RM::Factory.create("DV_AMOUNT", magnitude: 10)
+dv_amount = OpenEHR::RM::Factory.create("DvAmount", magnitude: 10)
 
 ```
 The working examples are available under [spec directory](https://github.com/skoba/ruby-impl-openehr/tree/master/spec).

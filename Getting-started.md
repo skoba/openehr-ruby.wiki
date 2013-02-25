@@ -65,7 +65,7 @@ archetype = adl_parser.parse
 ```ruby
 require 'openehr'
 
-dv_boolean = OpenEHR::RM::DataValue::Basic::DvBoolean.new(value: true)
+dv_boolean = OpenEHR::RM::DataTypes::Basic::DvBoolean.new(value: true)
 dv_amount = OpenEHR::RM::DataTypes::Quantity::DvQuantity.new(magnitude: 10)
 ```
 Factory class is useful to generate RM instances. e.g.

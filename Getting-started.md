@@ -1,6 +1,6 @@
 # Getting started.
 
-Welcome to our openEHR-ruby implementation project. This project provide core library to build EHR by the openEHR standard specifications. You should learn about these technology to utilize this library.
+Welcome to our openEHR-ruby implementation project. This project provides a core library to build an EHR conforming to the openEHR standard specifications. You should learn about this technology to utilize this library.
 
 * The openEHR Project
 
@@ -9,14 +9,14 @@ Welcome to our openEHR-ruby implementation project. This project provide core li
 
 * Ruby
 
-  We use Ruby 1.9.3 and will move to 2.0.0 in near future. Textbook and documents are available in anywhere and I recommend these textbooks.
+  We use Ruby 1.9.3 and will move to 2.0.0 in near future. Textbook and documents are available widely and I recommend these textbooks:
   * [Programming Ruby 1.9](http://pragprog.com/book/ruby3/programming-ruby-1-9)
   * [The Ruby Programming Language](http://shop.oreilly.com/product/9780596516178.do)
   * [Official documents](http://www.ruby-lang.org/en/documentation/)
 
 * TDD/BDD(Test Driven Development/Behavior Driven Development)
 
-  This library adopts [RSpec](http://rspec.info/) for test framework. If you need sample codes, spec files are helpful. [RSpec textbook](http://pragprog.com/book/achbd/the-rspec-book) is also available and useful to understand behavior driven development.
+  This library adopts [RSpec](http://rspec.info/) for its test framework. If you need sample code, spec files are helpful. [RSpec textbook](http://pragprog.com/book/achbd/the-rspec-book) is also available and useful to understand behavior driven development.
 
 ## What you need to implement
 
